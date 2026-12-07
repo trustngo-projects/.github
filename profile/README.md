@@ -17,6 +17,7 @@ We release the parts of our work that encode **public rules** — law, regulatio
 | Project | Description | Licence |
 |---|---|---|
 | [india-csr-135-calculator](https://github.com/trustngo-projects/india-csr-135-calculator) | Does a company in India have to spend on CSR under section 135 of the Companies Act, 2013, and how much? | MIT |
+| [india-msme-startup-tools](https://github.com/trustngo-projects/india-msme-startup-tools) | MSME classification for Udyam, PMEGP subsidy estimate, and DPIIT startup-recognition check | MIT |
 
 Each project lists its legal sources, its limits and its tests. None of it is legal advice.
 
